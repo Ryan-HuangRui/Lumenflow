@@ -53,14 +53,14 @@
     "胶片感不是简单加颗粒，必须同时处理高光过渡和暗部密度。"
   ],
   "source_evidence": {
-    "tutorial_count": 8,
+    "tutorial_count": 9,
     "category_counts": {
-      "basic_tone": 125,
+      "basic_tone": 140,
       "color_grading": 8,
-      "hsl_color": 74,
+      "hsl_color": 88,
       "mask_local": 1,
       "presence_detail": 7,
-      "tone_curve": 105
+      "tone_curve": 114
     }
   },
   "raw_profile_role": "none",

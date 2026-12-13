@@ -36,8 +36,8 @@
   },
   "operation_order": [
     "exposure_and_basic_tone",
-    "tone_curve",
     "hsl_color_cleanup",
+    "tone_curve",
     "local_adjustments",
     "color_grading",
     "detail_and_texture",
@@ -54,14 +54,14 @@
     "避免为了通透过度去朦胧导致边缘发硬。"
   ],
   "source_evidence": {
-    "tutorial_count": 4,
+    "tutorial_count": 5,
     "category_counts": {
-      "basic_tone": 59,
+      "basic_tone": 82,
       "color_grading": 10,
-      "hsl_color": 33,
-      "mask_local": 11,
+      "hsl_color": 40,
+      "mask_local": 20,
       "presence_detail": 9,
-      "tone_curve": 38
+      "tone_curve": 39
     }
   },
   "raw_profile_role": "none",
